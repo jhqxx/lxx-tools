@@ -2,8 +2,8 @@
  * S3（及 S3 兼容存储）同步：AWS Signature V4（路径式 URL）。
  */
 import type { SyncConfigInput, SyncProvider, SyncResult } from './types';
-import type { SyncSnapshot } from '@/utils/snapshot';
-import { parseSnapshot } from '@/utils/snapshot';
+import type { SyncSnapshot } from '@/features/core/snapshot';
+import { parseSnapshot } from '@/features/core/snapshot';
 
 const enc = new TextEncoder();
 

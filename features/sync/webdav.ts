@@ -2,8 +2,8 @@
  * WebDAV 同步：PUT/GET JSON 快照，可选 Basic 认证。
  */
 import type { SyncConfigInput, SyncProvider, SyncResult } from './types';
-import type { SyncSnapshot } from '@/utils/snapshot';
-import { parseSnapshot } from '@/utils/snapshot';
+import type { SyncSnapshot } from '@/features/core/snapshot';
+import { parseSnapshot } from '@/features/core/snapshot';
 
 export function fullUrl(cfg: SyncConfigInput): string {
   const base = (cfg.endpoint || '').trim().replace(/\/+$/, '');

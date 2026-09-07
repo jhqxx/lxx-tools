@@ -1,8 +1,8 @@
 {
-  "name": "li-web-interceptor",
-  "description": "网站拦截器浏览器扩展：拦截指定网站、白名单、随机密码、定期解锁、衍生网站拦截",
+  "name": "web-tools",
+  "description": "Web Tools browser extension: site blocking, whitelist, timed unlock, Pomodoro, stats, sync.",
   "private": true,
-  "version": "1.0.2",
+  "version": "1.1.0",
   "type": "module",
   "scripts": {
     "dev": "wxt",

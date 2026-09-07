@@ -9,7 +9,7 @@ cd "$(dirname "$0")/.."
 VERSION=$(node -p "require('./package.json').version")
 REMOTE=$(git remote get-url origin)
 REPO=$(echo "$REMOTE" | sed -E 's#(git@|https://)[^:/]+[:/]([^/]+/[^/]+)\.git#\2#')
-ZIP="dist/li-web-interceptor-${VERSION}-chrome.zip"
+ZIP="dist/web-tools-${VERSION}-chrome.zip"
 
 if [ ! -f "$ZIP" ]; then
   echo "缺少 $ZIP，先运行 npm run zip"

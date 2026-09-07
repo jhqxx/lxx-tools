@@ -8,9 +8,9 @@ import type {
   ActiveCountdown,
   DomainOptions,
   WhitelistRule,
-} from './types';
+} from '../core/types';
 import { COMMON_TLDS, getRegistrableDomain, normalizeHost } from './domain';
-import { isInWindow } from './time';
+import { isInWindow } from '../focus/time';
 
 export type Decision =
   | {

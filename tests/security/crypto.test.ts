@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { generatePassword, hashPassword, verifyPassword, encryptText, decryptText } from '@/utils/crypto';
+import { generatePassword, hashPassword, verifyPassword, encryptText, decryptText } from '@/features/security/crypto';
 
 describe('generatePassword', () => {
   it('生成指定长度且只含允许字符', () => {

@@ -1,13 +1,13 @@
-# LI 网站拦截器 · 使用说明
+# Web Tools · 使用说明
 
-版本 1.0.0 · 简体中文
+版本 1.1.0 · 简体中文
 
 一个拦截分心网站的浏览器扩展（Chrome / Edge，Manifest V3）：拦截你指定的网站、白名单、随机密码、定期解锁、关键词、多档案、番茄钟、同步备份。
 
 ## 安装
 
 ### 方式一：GitHub Releases 分发包（推荐）
-1. 到本仓库的 **Releases** 页面下载最新 `li-web-interceptor-1.0.0-chrome.zip`；
+1. 到本仓库的 **Releases** 页面下载最新 `web-tools-1.1.0-chrome.zip`；
 2. 解压得到一个 `chrome-mv3` 文件夹；
 3. 打开 `chrome://extensions`（Edge 为 `edge://extensions`），开启右上角「开发者模式」；
 4. 点「加载已解压的扩展程序」，选择解压出的 `chrome-mv3` 文件夹。

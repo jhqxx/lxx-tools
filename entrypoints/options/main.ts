@@ -1,16 +1,16 @@
 import './style.css';
-import { send } from '@/utils/messaging';
-import { getActiveProfile } from '@/utils/storage';
-import { minToClock, parseClockToMin, formatRemaining, pomodoroRemainingSec } from '@/utils/time';
-import { SECURITY_QUESTIONS } from '@/utils/types';
-import { computeTodayStats, actionLabel } from '@/utils/stats';
-import { parseHostList } from '@/utils/hostlist';
-import { t, weekdayWithPrefix , applyI18n, applyI18nWhenReady, setLang } from '@/utils/i18n';
-import { applyTheme } from '@/utils/theme';
+import { send } from '@/features/core/messaging';
+import { getActiveProfile } from '@/features/core/storage';
+import { minToClock, parseClockToMin, formatRemaining, pomodoroRemainingSec } from '@/features/focus/time';
+import { SECURITY_QUESTIONS } from '@/features/core/types';
+import { computeTodayStats, actionLabel } from '@/features/focus/stats';
+import { parseHostList } from '@/features/blocking/hostlist';
+import { t, weekdayWithPrefix , applyI18n, applyI18nWhenReady, setLang } from '@/features/core/i18n';
+import { applyTheme } from '@/features/core/theme';
 
 document.documentElement.classList.add('pre-i18n');
-import { SITE_TEMPLATES } from '@/utils/templates';
-import type { AppState, BlockRule, BlockType, MatchMode, TimeWindow, WhitelistType } from '@/utils/types';
+import { SITE_TEMPLATES } from '@/features/blocking/templates';
+import type { AppState, BlockRule, BlockType, MatchMode, TimeWindow, WhitelistType } from '@/features/core/types';
 
 const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
 
@@ -737,7 +737,7 @@ $('btn-save-security').addEventListener('click', async () => {
 // ---------- 数据 ----------
 $('btn-export').addEventListener('click', async () => {
   const { json } = await send({ type: 'export-snapshot' });
-  download(json, `li-web-interceptor-${new Date().toISOString().slice(0, 10)}.json`, 'application/json');
+  download(json, `web-tools-${new Date().toISOString().slice(0, 10)}.json`, 'application/json');
   flashMsg(t('dataExported'));
 });
 $('btn-import').addEventListener('click', () => $<HTMLInputElement>('import-file').click());

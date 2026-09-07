@@ -10,14 +10,14 @@ import {
   resetAttemptCountersIfNewDay,
   resetPomodoroDayIfNewDay,
   clearHostGrants,
-} from '@/utils/storage';
-import { decide, resolveBlockTarget, computePatterns } from '@/utils/rules';
-import { getHostname, normalizeHost } from '@/utils/domain';
-import { hashPassword, verifyPassword, generatePassword, encryptText, decryptText } from '@/utils/crypto';
-import { buildSnapshot, serializeSnapshot, parseSnapshot, applySnapshot } from '@/utils/snapshot';
-import { uid } from '@/utils/id';
-import { getSyncProvider } from '@/sync';
-import type { SyncConfigInput } from '@/sync/types';
+} from '@/features/core/storage';
+import { decide, resolveBlockTarget, computePatterns } from '@/features/blocking/rules';
+import { getHostname, normalizeHost } from '@/features/blocking/domain';
+import { hashPassword, verifyPassword, generatePassword, encryptText, decryptText } from '@/features/security/crypto';
+import { buildSnapshot, serializeSnapshot, parseSnapshot, applySnapshot } from '@/features/core/snapshot';
+import { uid } from '@/features/core/id';
+import { getSyncProvider } from '@/features/sync';
+import type { SyncConfigInput } from '@/features/sync/types';
 import {
   pomodoroAdvance,
   pomodoroPause,
@@ -25,16 +25,16 @@ import {
   pomodoroResume,
   pomodoroStart,
   pomodoroStop,
-} from '@/utils/time';
-import { t } from '@/utils/i18n';
-import type { Message, AddBlockPayload, AddWhitelistPayload } from '@/utils/messaging';
+} from '@/features/focus/time';
+import { t } from '@/features/core/i18n';
+import type { Message, AddBlockPayload, AddWhitelistPayload } from '@/features/core/messaging';
 import type {
   AppState,
   BlockRule,
   HistoryAction,
   Profile,
   WhitelistRule,
-} from '@/utils/types';
+} from '@/features/core/types';
 
 const MENU_BLOCK_PAGE = 'liwi-block-page';
 const MENU_BLOCK_LINK = 'liwi-block-link';

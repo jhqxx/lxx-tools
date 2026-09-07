@@ -1,14 +1,14 @@
 import './style.css';
 import { browser } from 'wxt/browser';
-import { send } from '@/utils/messaging';
-import { decide, findBlockRule } from '@/utils/rules';
-import { getActiveProfile } from '@/utils/storage';
-import { formatRemaining } from '@/utils/time';
-import { t , applyI18n, applyI18nWhenReady, setLang } from '@/utils/i18n';
-import { applyTheme } from '@/utils/theme';
+import { send } from '@/features/core/messaging';
+import { decide, findBlockRule } from '@/features/blocking/rules';
+import { getActiveProfile } from '@/features/core/storage';
+import { formatRemaining } from '@/features/focus/time';
+import { t , applyI18n, applyI18nWhenReady, setLang } from '@/features/core/i18n';
+import { applyTheme } from '@/features/core/theme';
 
 document.documentElement.classList.add('pre-i18n');
-import type { AppState, BlockRule } from '@/utils/types';
+import type { AppState, BlockRule } from '@/features/core/types';
 
 const params = new URLSearchParams(location.search);
 const originalUrl = params.get('url') ?? '';

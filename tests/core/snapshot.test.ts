@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
-import { buildSnapshot, applySnapshot, isSnapshot, serializeSnapshot, parseSnapshot } from '@/utils/snapshot';
-import { defaultState } from '@/utils/storage';
-import type { AppState } from '@/utils/types';
+import { buildSnapshot, applySnapshot, isSnapshot, serializeSnapshot, parseSnapshot } from '@/features/core/snapshot';
+import { defaultState } from '@/features/core/storage';
+import type { AppState } from '@/features/core/types';
 
 const state: AppState = defaultState();
 state.profiles[0]!.blockList.push({
@@ -46,7 +46,7 @@ describe('snapshot v2', () => {
   });
 });
 
-import { _migrateForTest } from '@/utils/storage';
+import { _migrateForTest } from '@/features/core/storage';
 
 describe('v1 → v2 迁移', () => {
   it('迁移旧拦截/白名单/时段到默认档案', () => {

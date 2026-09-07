@@ -1,6 +1,6 @@
-# LI 网站拦截器 (li-web-interceptor)
+# Web Tools (web-tools)
 
-[![CI](https://github.com/JHQXX/li-web-interceptor/actions/workflows/ci.yml/badge.svg)](https://github.com/JHQXX/li-web-interceptor/actions/workflows/ci.yml)
+[![CI](https://github.com/JHQXX/web-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/JHQXX/web-tools/actions/workflows/ci.yml)
 
 一个面向 Chromium（Chrome / Edge）的浏览器扩展（Manifest V3）：拦截指定网站，帮助你专注与自律。功能集参考 Extfy「Website Blocker」全量对齐，当前全部免费。
 
@@ -65,24 +65,25 @@ npm run compile    # TypeScript 类型检查
 4. 首次加载会从旧版数据自动迁移。
 
 ## 目录结构
+
+按工具能力分类，入口层（`entrypoints/`）只负责界面与浏览器生命周期：
+
 ```
 entrypoints/
-  background.ts        # 统一拦截判定、静默/历史/alarms/角标/冷却/番茄
+  background.ts        # 统一调度：拦截、alarms、角标、同步、消息处理
   blocked/             # 全屏拦截页（文案/重定向/倒计时/密码+安全问题）
   popup/               # 弹窗（快速拦截、番茄钟、全站白名单）
-  options/             # 设置页（9 个 Tab）
-utils/
-  types.ts             # v2 存储 schema 与消息协议
-  rules.ts             # 匹配引擎（模式/类型/白名单模式/关键词/按次/排程）
-  storage.ts           # chrome.storage 封装、v1→v2 迁移、档案助手
-  time.ts              # 时段与番茄钟状态机
-  crypto.ts            # 密码/安全答案哈希与加密
-  snapshot.ts          # 数据快照（导出/导入/同步数据格式）
-  messaging.ts         # UI 与 background 通信
-sync/
-  webdav.ts / s3.ts    # 同步桩实现（后开）
-  index.ts             # 特性开关与提供方注册
+  options/             # 设置页（10 个 Tab）
+features/
+  blocking/            # 拦截工具：域名解析、规则引擎、匹配模式、预置模板
+  core/                # 平台核心：存储、类型、消息协议、快照、i18n、主题
+  focus/               # 专注工具：番茄钟、时间窗、统计
+  security/            # 隐私安全：随机密码、密码/答案哈希、凭据加密
+  sync/                # 数据工具：WebDAV / S3 兼容存储同步
+tests/
+  blocking/ core/ focus/ security/ sync/   # 与模块一一对应
 ```
+
 
 ## 已知限制
 - 密码与禁用冷却均为软性自律：用户仍可通过卸载 / 禁用扩展绕过，这是浏览器对消费级扩展的固有限制。

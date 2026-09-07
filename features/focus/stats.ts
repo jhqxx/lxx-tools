@@ -1,8 +1,8 @@
 /**
  * 今日统计（纯函数，可单测）：基于历史记录计算拦截概览。
  */
-import type { HistoryEntry, HistoryAction } from './types';
-import { t } from './i18n';
+import type { HistoryEntry, HistoryAction } from '../core/types';
+import { t } from '../core/i18n';
 
 export interface DayStats {
   totalBlocked: number;

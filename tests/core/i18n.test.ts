@@ -1,17 +1,17 @@
 import { describe, it, expect, beforeEach } from 'vitest';
-import { setLang, t } from '@/utils/i18n';
-import { defaultState, _migrateForTest } from '@/utils/storage';
+import { setLang, t } from '@/features/core/i18n';
+import { defaultState, _migrateForTest } from '@/features/core/storage';
 
 describe('i18n setLang', () => {
   beforeEach(() => setLang('auto'));
   it('en 时返回英文', () => {
     setLang('en');
-    expect(t('appName')).toBe('LI Web Interceptor');
+    expect(t('appName')).toBe('Web Tools');
     expect(t('navBlockList')).toBe('Block List');
   });
   it('zh 时返回中文', () => {
     setLang('zh');
-    expect(t('appName')).toBe('LI 网站拦截器');
+    expect(t('appName')).toBe('Web Tools');
     expect(t('navBlockList')).toBe('拦截列表');
   });
   it('auto 时至少不是裸 key', () => {

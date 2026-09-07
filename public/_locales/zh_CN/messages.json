@@ -1,10 +1,8 @@
 {
   "appName": {
-    "message": "LI 网站拦截器"
+    "message": "Web Tools"
   },
-  "appDesc": {
-    "message": "拦截指定网站：匹配模式、拦截类型、白名单、关键词、档案、番茄钟、统计、同步。"
-  },
+  "appDesc": "Web 工具箱：网站拦截、白名单、关键词、档案、番茄钟、统计、同步。",
   "versionShort": {
     "message": "v2"
   },
@@ -515,9 +513,7 @@
   "syncLastSync": {
     "message": "上次同步：$1"
   },
-  "popupBrand": {
-    "message": "拦截器"
-  },
+  "popupBrand": "工具箱",
   "popupThemeToggle": {
     "message": "切换深色/浅色"
   },
@@ -912,7 +908,7 @@
     "message": "English"
   },
   "onboardingTitle": {
-    "message": "欢迎使用 LI 网站拦截器"
+    "message": "欢迎使用 Web Tools"
   },
   "onboardingSub": {
     "message": "拦截分心网站，专注当下。以下几步带你快速上手。"

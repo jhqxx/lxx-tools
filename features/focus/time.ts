@@ -1,7 +1,7 @@
 /**
  * 时间/时段/番茄钟工具（纯函数，可单测）。
  */
-import type { PomodoroState, TimeWindow } from './types';
+import type { PomodoroState, TimeWindow } from '../core/types';
 
 export interface ScheduleLike {
   days: number[];

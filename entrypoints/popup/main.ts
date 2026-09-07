@@ -1,14 +1,14 @@
 import './style.css';
 import { browser } from 'wxt/browser';
-import { send } from '@/utils/messaging';
-import { findBlockRule, findWhitelistRule } from '@/utils/rules';
-import { getActiveProfile } from '@/utils/storage';
-import { formatRemaining, pomodoroRemainingSec } from '@/utils/time';
-import { t , applyI18n, applyI18nWhenReady, setLang } from '@/utils/i18n';
-import { applyTheme } from '@/utils/theme';
+import { send } from '@/features/core/messaging';
+import { findBlockRule, findWhitelistRule } from '@/features/blocking/rules';
+import { getActiveProfile } from '@/features/core/storage';
+import { formatRemaining, pomodoroRemainingSec } from '@/features/focus/time';
+import { t , applyI18n, applyI18nWhenReady, setLang } from '@/features/core/i18n';
+import { applyTheme } from '@/features/core/theme';
 
 document.documentElement.classList.add('pre-i18n');
-import type { AppState, BlockType } from '@/utils/types';
+import type { AppState, BlockType } from '@/features/core/types';
 
 const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
 

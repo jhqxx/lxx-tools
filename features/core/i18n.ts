@@ -4,8 +4,8 @@
  * - auto 时回退 chrome.i18n（浏览器语言），再兜底中文
  */
 import { browser } from 'wxt/browser';
-import zhDict from './messages-zh.json';
-import enDict from './messages-en.json';
+import zhDict from './i18n/messages-zh.json';
+import enDict from './i18n/messages-en.json';
 import type { Lang } from './types';
 
 const zh = zhDict as unknown as Record<string, string>;

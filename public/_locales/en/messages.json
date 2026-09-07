@@ -1,10 +1,8 @@
 {
   "appName": {
-    "message": "LI Web Interceptor"
+    "message": "Web Tools"
   },
-  "appDesc": {
-    "message": "Block distracting websites: match modes, block types, whitelist, keywords, profiles, Pomodoro, stats, sync."
-  },
+  "appDesc": "Web toolbox: site blocking, whitelist, keywords, profiles, Pomodoro, stats, sync.",
   "versionShort": {
     "message": "v2"
   },
@@ -515,9 +513,7 @@
   "syncLastSync": {
     "message": "Last sync: $1"
   },
-  "popupBrand": {
-    "message": "Interceptor"
-  },
+  "popupBrand": "Toolbox",
   "popupThemeToggle": {
     "message": "Toggle dark/light"
   },
@@ -912,7 +908,7 @@
     "message": "English"
   },
   "onboardingTitle": {
-    "message": "Welcome to LI Web Interceptor"
+    "message": "Welcome to Web Tools"
   },
   "onboardingSub": {
     "message": "Block distracting sites and stay focused. A few steps to get started."

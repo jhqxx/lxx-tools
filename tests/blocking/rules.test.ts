@@ -8,8 +8,8 @@ import {
   findBlockRule,
   findKeyword,
   decide,
-} from '@/utils/rules';
-import type { BlockRule, WhitelistRule, TimeWindow } from '@/utils/types';
+} from '@/features/blocking/rules';
+import type { BlockRule, WhitelistRule, TimeWindow } from '@/features/core/types';
 
 const mkRule = (over: Partial<BlockRule> = {}): BlockRule => ({
   id: 'b1',
@@ -252,7 +252,7 @@ describe('findBlockRule', () => {
   });
 });
 
-import { computePatterns } from '@/utils/rules';
+import { computePatterns } from '@/features/blocking/rules';
 
 describe('默认只拦当前域名（衍生扩展全关）', () => {
   it('全关时只生成精确域名模式', () => {

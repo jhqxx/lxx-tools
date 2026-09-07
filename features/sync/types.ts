@@ -1,7 +1,7 @@
 /**
  * 付费同步（后开）接口定义。
  */
-import type { SyncSnapshot } from '@/utils/snapshot';
+import type { SyncSnapshot } from '@/features/core/snapshot';
 
 export type SyncProviderId = 'webdav' | 's3';
 

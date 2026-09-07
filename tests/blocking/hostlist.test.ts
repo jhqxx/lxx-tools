@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { parseHostList } from '@/utils/hostlist';
+import { parseHostList } from '@/features/blocking/hostlist';
 
 describe('parseHostList', () => {
   it('按换行/逗号/空格/中文逗号分隔并去重空白', () => {

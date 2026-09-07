@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { isInSchedule, formatRemaining, parseClockToMin, minToClock } from '@/utils/time';
+import { isInSchedule, formatRemaining, parseClockToMin, minToClock } from '@/features/focus/time';
 
 const mkTime = (day: number, h: number, m: number) => {
   const d = new Date(2026, 0, 4); // 周日
@@ -45,7 +45,7 @@ describe('time helpers', () => {
   });
 });
 
-import { pomodoroInitial, pomodoroStart, pomodoroPause, pomodoroResume, pomodoroStop, pomodoroAdvance, dateKey } from '@/utils/time';
+import { pomodoroInitial, pomodoroStart, pomodoroPause, pomodoroResume, pomodoroStop, pomodoroAdvance, dateKey } from '@/features/focus/time';
 
 describe('pomodoro 状态机', () => {
   it('start 进入 focus 并计时', () => {

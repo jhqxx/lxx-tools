@@ -1,8 +1,8 @@
 ## 下载与安装
 
-- 下载 **li-web-interceptor-@VERSION@-chrome.zip**，解压后在 `chrome://extensions` 开启「开发者模式」→「加载已解压的扩展程序」→ 选择 `chrome-mv3` 文件夹。
-- 使用说明见 [USAGE.md](https://github.com/JHQXX/li-web-interceptor/blob/main/USAGE.md)
-- 隐私政策见 [PRIVACY.md](https://github.com/JHQXX/li-web-interceptor/blob/main/PRIVACY.md)
+- 下载 **web-tools-@VERSION@-chrome.zip**，解压后在 `chrome://extensions` 开启「开发者模式」→「加载已解压的扩展程序」→ 选择 `chrome-mv3` 文件夹。
+- 使用说明见 [USAGE.md](https://github.com/JHQXX/web-tools/blob/main/USAGE.md)
+- 隐私政策见 [PRIVACY.md](https://github.com/JHQXX/web-tools/blob/main/PRIVACY.md)
 
 ## 功能
 

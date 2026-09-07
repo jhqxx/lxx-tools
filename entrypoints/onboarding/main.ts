@@ -1,8 +1,8 @@
 import './style.css';
 import { browser } from 'wxt/browser';
-import { send } from '@/utils/messaging';
-import { setLang, applyI18n, applyI18nWhenReady } from '@/utils/i18n';
-import { applyTheme } from '@/utils/theme';
+import { send } from '@/features/core/messaging';
+import { setLang, applyI18n, applyI18nWhenReady } from '@/features/core/i18n';
+import { applyTheme } from '@/features/core/theme';
 
 document.documentElement.classList.add('pre-i18n');
 

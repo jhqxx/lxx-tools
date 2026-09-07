@@ -1,8 +1,8 @@
 import { describe, it, expect } from 'vitest';
-import { sha256Hex, buildCanonicalRequest, buildS3Authorization } from '@/sync/s3';
-import { fullUrl, webdavProvider } from '@/sync/webdav';
-import { s3Provider } from '@/sync/s3';
-import type { SyncConfigInput } from '@/sync/types';
+import { sha256Hex, buildCanonicalRequest, buildS3Authorization } from '@/features/sync/s3';
+import { fullUrl, webdavProvider } from '@/features/sync/webdav';
+import { s3Provider } from '@/features/sync/s3';
+import type { SyncConfigInput } from '@/features/sync/types';
 
 const GET_PARAMS = {
   method: 'GET',

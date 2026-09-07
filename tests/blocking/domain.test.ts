@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { normalizeHost, getHostname, getRegistrableDomain } from '@/utils/domain';
+import { normalizeHost, getHostname, getRegistrableDomain } from '@/features/blocking/domain';
 
 describe('normalizeHost', () => {
   it('去掉协议与路径', () => {

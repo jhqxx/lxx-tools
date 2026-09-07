@@ -1,9 +1,9 @@
 import { describe, it, expect } from 'vitest';
-import { computeTodayStats, startOfToday, actionLabel } from '@/utils/stats';
-import { SITE_TEMPLATES, findTemplate } from '@/utils/templates';
-import { resetPomodoroDayIfNewDay } from '@/utils/storage';
-import { defaultState } from '@/utils/storage';
-import type { HistoryEntry } from '@/utils/types';
+import { computeTodayStats, startOfToday, actionLabel } from '@/features/focus/stats';
+import { SITE_TEMPLATES, findTemplate } from '@/features/blocking/templates';
+import { resetPomodoroDayIfNewDay } from '@/features/core/storage';
+import { defaultState } from '@/features/core/storage';
+import type { HistoryEntry } from '@/features/core/types';
 
 const entry = (host: string, action: HistoryEntry['action'], at: number): HistoryEntry => ({
   id: Math.random().toString(36),
@@ -73,7 +73,7 @@ describe('resetPomodoroDayIfNewDay', () => {
   });
 });
 
-import { clearHostGrants } from '@/utils/storage';
+import { clearHostGrants } from '@/features/core/storage';
 
 describe('clearHostGrants', () => {
   it('清除会话放行与倒计时（含 www 归一化）', () => {

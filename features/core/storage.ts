@@ -4,9 +4,9 @@
 import { browser } from 'wxt/browser';
 import type { AppState, BlockRule, HistoryEntry, Profile, WhitelistRule } from './types';
 import { HISTORY_LIMIT, STATE_VERSION } from './types';
-import { pomodoroInitial, dateKey } from './time';
-import { computePatterns } from './rules';
-import { normalizeHost } from './domain';
+import { pomodoroInitial, dateKey } from '../focus/time';
+import { computePatterns } from '../blocking/rules';
+import { normalizeHost } from '../blocking/domain';
 
 const STATE_KEY = 'liwi:state:v2';
 
