@@ -1,6 +1,6 @@
 {
   "appName": {
-    "message": "Web Tools"
+    "message": "LXX Tools"
   },
   "appDesc": "Web 工具箱：网站拦截、白名单、关键词、档案、番茄钟、统计、同步。",
   "versionShort": {
@@ -908,7 +908,7 @@
     "message": "English"
   },
   "onboardingTitle": {
-    "message": "欢迎使用 Web Tools"
+    "message": "欢迎使用 LXX Tools"
   },
   "onboardingSub": {
     "message": "拦截分心网站，专注当下。以下几步带你快速上手。"

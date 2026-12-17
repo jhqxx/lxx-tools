@@ -6,12 +6,12 @@ describe('i18n setLang', () => {
   beforeEach(() => setLang('auto'));
   it('en 时返回英文', () => {
     setLang('en');
-    expect(t('appName')).toBe('Web Tools');
+    expect(t('appName')).toBe('LXX Tools');
     expect(t('navBlockList')).toBe('Block List');
   });
   it('zh 时返回中文', () => {
     setLang('zh');
-    expect(t('appName')).toBe('Web Tools');
+    expect(t('appName')).toBe('LXX Tools');
     expect(t('navBlockList')).toBe('拦截列表');
   });
   it('auto 时至少不是裸 key', () => {

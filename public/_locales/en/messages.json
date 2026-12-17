@@ -1,6 +1,6 @@
 {
   "appName": {
-    "message": "Web Tools"
+    "message": "LXX Tools"
   },
   "appDesc": "Web toolbox: site blocking, whitelist, keywords, profiles, Pomodoro, stats, sync.",
   "versionShort": {
@@ -908,7 +908,7 @@
     "message": "English"
   },
   "onboardingTitle": {
-    "message": "Welcome to Web Tools"
+    "message": "Welcome to LXX Tools"
   },
   "onboardingSub": {
     "message": "Block distracting sites and stay focused. A few steps to get started."

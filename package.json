@@ -1,6 +1,6 @@
 {
   "name": "lxx-tools",
-  "description": "Web Tools browser extension: site blocking, whitelist, timed unlock, Pomodoro, stats, sync.",
+  "description": "LXX Tools browser extension: site blocking, whitelist, timed unlock, Pomodoro, stats, sync.",
   "private": true,
   "version": "1.1.0",
   "type": "module",

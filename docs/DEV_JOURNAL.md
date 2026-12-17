@@ -1,4 +1,4 @@
-# Web Tools · 开发历程与思路总结
+# LXX Tools · 开发历程与思路总结
 
 > 记录于 2026-08-24
 
@@ -35,7 +35,7 @@
 - **CD**：推 `v1.0.x` 标签自动 构建 → 打包 zip → 生成发布正文 → 创建 Release → 上传附件。
 - **文档**：README（含 CI 徽章）、USAGE.md（使用说明）、PRIVACY.md（隐私政策）。
 - **赞助**：支付宝 / 微信收款码（`sponsor/`，README 展示）。
-- **当前主分支已重构为 Web Tools（包名 `web-tools`，v1.1.0）**，按 `features/blocking`、`features/core`、`features/focus`、`features/security`、`features/sync` 分类模块。
+- **当前主分支已重构为 LXX Tools（包名 `lxx-tools`，v1.1.0）**，按 `features/blocking`、`features/core`、`features/focus`、`features/security`、`features/sync` 分类模块。
 
 ## 六、后续方向
 - 规则标签 / 批量操作、渐进式拦截（先警告再拦）、按时间自动切换档案、每日/每周专注报告、自动同步（定时 push）、多浏览器上架（Edge / Firefox AMO）。

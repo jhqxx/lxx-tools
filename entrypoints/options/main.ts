@@ -737,7 +737,7 @@ $('btn-save-security').addEventListener('click', async () => {
 // ---------- 数据 ----------
 $('btn-export').addEventListener('click', async () => {
   const { json } = await send({ type: 'export-snapshot' });
-  download(json, `web-tools-${new Date().toISOString().slice(0, 10)}.json`, 'application/json');
+  download(json, `lxx-tools-${new Date().toISOString().slice(0, 10)}.json`, 'application/json');
   flashMsg(t('dataExported'));
 });
 $('btn-import').addEventListener('click', () => $<HTMLInputElement>('import-file').click());
